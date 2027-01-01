@@ -1,0 +1,11 @@
+OrderID,OrderDate,CustomerID,Region,Category,Quantity,UnitPrice
+101,2026-01-05,C001,Mumbai,Electronics,2,15000
+102,2026-01-10,C002,Pune,Clothing,3,1000
+103,2026-01-15,C003,Delhi,Electronics,1,25000
+104,2026-02-05,C004,Mumbai,Furniture,2,8000
+105,2026-02-12,C005,Pune,Clothing,4,1200
+106,2026-02-15,C006,Delhi,Furniture,1,12000
+107,2026-02-20,C007,Mumbai,Electronics,1,18000
+102,2026-01-10,C002,Pune,Clothing,3,1000
+108,2026-03-01,C008,Delhi,Electronics,2,20000
+
